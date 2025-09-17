@@ -1,6 +1,13 @@
 {
     "Epic.mp3": {
+        "plays": 4,
+        "total_time": 38.94260859489441
+    },
+    "Open.mp3": {
         "plays": 2,
-        "total_time": 2.5017776489257812
+        "total_time": 5.90103006362915,
+        "start_time": 1758113059.9293272,
+        "paused_duration": 0,
+        "pause_start": 1758113080.4860594
     }
 }
